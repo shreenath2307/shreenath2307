@@ -119,7 +119,25 @@ Also: [Savitri Cashews](https://github.com/shreenath2307/savitri-cashews-website
 <img src="./assets/h-latest.svg" alt="Latest work, auto-updated" width="100%">
 
 <!--AUTO:START-->
-This list fills in on the next workflow run.
+**Languages in my public repos right now**
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,css,html,bash" alt="js, ts, py, css, html, bash">
+
+**Recently pushed**
+
+| Repository | About | Language | Last push |
+|---|---|---|---|
+| [RTOShield](https://github.com/shreenath2307/RTOShield) |  | TypeScript | 2026-12-02 |
+| [Skyward-Airline-Reservation](https://github.com/shreenath2307/Skyward-Airline-Reservation) | Skyward - Full-Stack Airline Seat Reservation System (Node.js, Express, MySQL) | JavaScript | 2026-11-15 |
+| [PaperBlossom](https://github.com/shreenath2307/PaperBlossom) |  | JavaScript | 2026-11-14 |
+| [savitri-cashews-website](https://github.com/shreenath2307/savitri-cashews-website) | Website for Savitri Enterprises - Cashewnut Factory & Shop, Poladpur | HTML | 2026-11-09 |
+| [Habibi_City](https://github.com/shreenath2307/Habibi_City) |  | TypeScript | 2026-10-21 |
+
+**Recent commits in other people's repos**
+
+- [Tana-38/ecommerce-shopping-system-cpp](https://github.com/Tana-38/ecommerce-shopping-system-cpp), last on 2026-11-20
+- [viralala/sigil](https://github.com/viralala/sigil), last on 2026-11-04
+- [viralala/Wattway](https://github.com/viralala/Wattway), last on 2026-10-22
 <!--AUTO:END-->
 
 <img src="./assets/h-stats.svg" alt="GitHub, by the numbers" width="100%">
