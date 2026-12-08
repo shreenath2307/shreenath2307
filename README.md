@@ -17,6 +17,7 @@ I'm Shreenath Utekar, a second-year CSE student at VIT Pune. I mostly build fron
 ![Vite](https://img.shields.io/badge/Vite-16505A?style=for-the-badge&logo=vite&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-16505A?style=for-the-badge&logo=framer&logoColor=white)
 ![GSAP](https://img.shields.io/badge/GSAP-16505A?style=for-the-badge&logo=greensock&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-16505A?style=for-the-badge&logo=flutter&logoColor=white)
 
 **Backend and data**<br>
 ![Node.js](https://img.shields.io/badge/Node.js-4F6A99?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -27,7 +28,9 @@ I'm Shreenath Utekar, a second-year CSE student at VIT Pune. I mostly build fron
 ![Supabase](https://img.shields.io/badge/Supabase-4F6A99?style=for-the-badge&logo=supabase&logoColor=white)
 
 **Languages and tools**<br>
+![Dart](https://img.shields.io/badge/Dart-17262B?style=for-the-badge&logo=dart&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-17262B?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-17262B?style=for-the-badge&logo=arduino&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-17262B?style=for-the-badge&logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-17262B?style=for-the-badge&logo=vercel&logoColor=white)
 
@@ -35,17 +38,19 @@ I'm Shreenath Utekar, a second-year CSE student at VIT Pune. I mostly build fron
 
 | Project | What it does | Built with |
 |---|---|---|
+| [**PatientTap**](https://github.com/viralala/Patient-Tap) ([live](https://www.patient-tap.shop)) | Team project: NFC medical ID for emergencies, with drug conflict checks, medicine verification and reminders. Has won hackathons | Flutter, Next.js, Supabase |
 | [**RTO Shield**](https://github.com/shreenath2307/RTOShield) | Scores Indian D2C orders for return-to-origin risk before dispatch, explains the score and picks an action | Next.js, FastAPI, LightGBM |
 | [**Skyward**](https://github.com/shreenath2307/Skyward-Airline-Reservation) | Airline seat reservation system with a hand-written database, built as a team DBMS project | Node.js, Express, MySQL |
 | [**Traceline**](https://github.com/shreenath2307/TraceLine) | AI indoor positioning for places with sparse infrastructure | React, Vite, Framer Motion |
 | [**Habibi City**](https://github.com/shreenath2307/Habibi_City) | Anonymous app where commuters post reports about their routes | Next.js, TypeScript, Supabase |
+| [**FingerVault**](https://github.com/viralala/FingerVault) | Team project: fingerprint-based employee information and emergency access system | Next.js, TypeScript, Arduino |
 | [**Savitri Cashews**](https://github.com/shreenath2307/savitri-cashews-website) | Website for a cashew factory and shop in Poladpur | HTML, GSAP |
 
 ## Where I've contributed
 
 | Repository | My part |
 |---|---|
-| [**WattWay**](https://github.com/viralala/Wattway): EV charging route and queue optimizer | Virtual queue, slot scheduler, trip history and realtime events |
+| [**WattWay**](https://github.com/viralala/Wattway): EV charging route and queue optimizer | Queue and realtime module: virtual queue, slot scheduler, trip history, plus queues, linked lists and heaps |
 | [**ShopSphere**](https://github.com/Tana-38/ecommerce-shopping-system-cpp): C++ e-commerce system | Team OOP project; opened the pull request for the full system and added the report and slides |
 | [**Sigil**](https://github.com/viralala/sigil): signature-based verification | README banner, flow diagram and feature table |
 
