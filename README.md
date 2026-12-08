@@ -144,16 +144,15 @@ Also: [Savitri Cashews](https://github.com/shreenath2307/savitri-cashews-website
 
 <div align="center">
 
-<img src="./profile/stats.svg" alt="GitHub stats" width="49%">
-<img src="./profile/top-langs.svg" alt="Most used languages" width="49%">
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" width="55%">
+  &nbsp;
+  <img src="./profile/top-langs.svg" alt="Most used languages" width="41.5%">
+</p>
 
-<img src="./profile/streak.svg" alt="Contribution streak" width="70%">
-
-<img src="./profile/activity.svg" alt="Contribution activity graph" width="100%">
-
-**My contribution calendar in 3D**
-
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D contribution calendar" width="100%">
+<p align="center">
+  <img src="./profile/streak.svg" alt="Contribution streak" width="60%">
+</p>
 
 </div>
 
