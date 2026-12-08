@@ -97,12 +97,12 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="14"
           height="99%"
-          stroke="#e4e2e2"
+          stroke="#235059"
           width="299"
           fill="#0F2A30"
-          stroke-opacity="0"
+          stroke-opacity="1"
         />
 
         
