@@ -119,10 +119,6 @@ Also: [Savitri Cashews](https://github.com/shreenath2307/savitri-cashews-website
 <img src="./assets/h-latest.svg" alt="Latest work, auto-updated" width="100%">
 
 <!--AUTO:START-->
-**Languages in my public repos right now**
-
-<img src="https://skillicons.dev/icons?i=js,ts,py,css,html,bash" alt="js, ts, py, css, html, bash">
-
 **Recently pushed**
 
 | Repository | About | Language | Last push |

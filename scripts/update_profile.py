@@ -4,9 +4,6 @@ import json, os, re, urllib.request
 USER = os.environ.get("GITHUB_REPOSITORY_OWNER", "shreenath2307")
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 SKIP = {USER.lower(), "aws_weather_"}  # repos never listed
-ICONS = {"JavaScript": "js", "TypeScript": "ts", "Python": "py", "HTML": "html", "CSS": "css",
-         "C++": "cpp", "C": "c", "Dart": "dart", "Java": "java", "Kotlin": "kotlin", "Go": "go",
-         "Rust": "rust", "PHP": "php", "Swift": "swift", "Shell": "bash"}
 
 
 def api(path, body=None):
@@ -27,18 +24,7 @@ def latest_block():
     repos = [r for r in api(f"/users/{USER}/repos?per_page=100&sort=pushed&type=owner")
              if not r["fork"] and not r["private"] and r["name"].lower() not in SKIP]
 
-    size = {}
-    for r in repos[:30]:
-        for lang, n in api(f"/repos/{r['full_name']}/languages").items():
-            size[lang] = size.get(lang, 0) + n
-    icons = [ICONS[l] for l in sorted(size, key=size.get, reverse=True) if l in ICONS]
-
-    out = []
-    if icons:
-        out += ["**Languages in my public repos right now**", "",
-                f'<img src="https://skillicons.dev/icons?i={",".join(icons)}" alt="{", ".join(icons)}">', ""]
-
-    out += ["**Recently pushed**", "", "| Repository | About | Language | Last push |", "|---|---|---|---|"]
+    out = ["**Recently pushed**", "", "| Repository | About | Language | Last push |", "|---|---|---|---|"]
     for r in repos[:5]:
         out.append(f"| [{r['name']}]({r['html_url']}) | {cell(r['description'])} | "
                    f"{r['language'] or ''} | {r['pushed_at'][:10]} |")
